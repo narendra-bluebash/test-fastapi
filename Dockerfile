@@ -23,6 +23,4 @@ COPY entrypoint.sh /app/
 RUN chmod +x ./entrypoint.sh
 ENV PATH="/app/.venv/bin:$PATH"
 
-RUN python3 main.py download-files
-
 ENTRYPOINT ["./entrypoint.sh"]
