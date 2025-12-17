@@ -1,0 +1,13 @@
+services:
+  dummy_apps_test:
+    image: dummy_apps_test:latest
+    container_name: dummy_apps_test_container
+    ports:
+      - 8000:8000
+    networks:
+      - dummy_apps_test
+    restart: always
+
+networks:
+  dummy_network_test:
+    driver: bridge
